@@ -4860,7 +4860,7 @@ var wt = st(X),
                                                     height: "100%"
                                                 },
                                                 width: "100%",
-                                                xiGsyNi6Q: "https://x.com/jenhsunhuangsol"
+                                                xiGsyNi6Q: "https://x.com/"
                                             })
                                         })
                                     })
@@ -4893,7 +4893,7 @@ var wt = st(X),
                                                 height: "100%",
                                                 id: "MabPE7gm4",
                                                 layoutId: "MabPE7gm4",
-                                                mqoNAA6Ye: "https://t.me/jenhsunhuangsol",
+                                                mqoNAA6Ye: "https://t.me/",
                                                 style: {
                                                     height: "100%"
                                                 },
